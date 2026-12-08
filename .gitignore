@@ -1,0 +1,55 @@
+# ==============================================================================
+# .gitignore untuk LKS AI Lab
+# Mengabaikan folder kerja siswa, cache Python, checkpoint Jupyter, & model besar
+# ==============================================================================
+
+# Folder kerja & jawaban sementara siswa
+workspace_siswa/
+jawaban_siswa/
+submission_siswa/
+temp/
+tmp/
+sandbox/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Output dataset sementara & model terlatih berukuran besar
+datasets/processed/*.csv
+datasets/processed/*.parquet
+!datasets/processed/.gitkeep
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+
+# Dokumen internal/referensi yang tidak dipublikasikan ke repo siswa
+docs/Proposal_Pelatihan_LKS_Artificial_Intelligence_2027.pdf
+docs/001_Panduan_Git_LKS_Cyber_Security.pdf
+
+# File sistem operasi & IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
