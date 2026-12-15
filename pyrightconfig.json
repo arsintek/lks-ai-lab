@@ -1,0 +1,10 @@
+{
+  "ignore": [
+    "00_onboarding/*_latihan.*",
+    "01_modul_a_eda/*_latihan.*",
+    "01_modul_a_eda/sesi3/latihan_soal.ipynb",
+    "02_modul_b_preprocessing/*_latihan.*",
+    "03_modul_c_modeling/*_latihan.*",
+    "04_modul_d_evaluasi_presentasi/*_latihan.*"
+  ]
+}
